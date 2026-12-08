@@ -1,4 +1,4 @@
-# AiChef – AI Recipe Generator
+# AiChef – AI Recipe Generator (React + Hugging Face)
 
 AiChef is a React application that generates cooking recipes from a list of ingredients you provide, using a **Mistral** model served through the **Hugging Face Inference API**.
 
